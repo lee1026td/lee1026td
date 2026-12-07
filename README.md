@@ -1,6 +1,5 @@
-# lee1026td
+# JeongJae Lee
 - Interesting in :
-  - Deep learning
+  - Geometric Deep learning
   - Generalist Robot Policy
   - 3D Computer Vision
-  - Agentic AI / AI Agent
